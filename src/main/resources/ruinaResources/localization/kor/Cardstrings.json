@@ -52,8 +52,8 @@
   },
   "ruina:Harvest": {
     "NAME": "수확",
-    "DESCRIPTION": "피해를 !D! 줍니다. NL 당신의 체력이 줄어들때마다 이 카드의 피해량이 감소합니다. (체력이 온전할때 최대 피해를 입힙니다.)",
-    "UPGRADE_DESCRIPTION": "피해를 !D! 줍니다. NL 당신의 체력이 줄어들때마다 이 카드의 피해량이 감소합니다. (체력이 온전할때 최대 피해를 입힙니다.) NL 방어도를 !B! 얻습니다."
+    "DESCRIPTION": "피해를 !D! 줍니다. NL 이 카드로 적을 처치하면 최대 체력을 !M! 얻고 골드를 !ruina:SecondMagic! 얻습니다. NL 소멸.",
+    "UPGRADE_DESCRIPTION": "피해를 !D! 줍니다. NL 이 카드로 적을 처치하면 최대 체력을 !M! 얻고 골드를 !ruina:SecondMagic! 얻습니다. NL 소멸."
   },
   "ruina:HomingInstinct": {
     "NAME": "귀소 본능",

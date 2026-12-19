@@ -52,8 +52,8 @@
   },
   "ruina:Harvest": {
     "NAME": "収穫",
-    "DESCRIPTION": "!D! ダメージを与える。 NL あなたのHPに応じてダメージが減る。 NL (HP最大で最大ダメージ)",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。 NL あなたのHPに応じてダメージが減る。 NL (HP最大で最大ダメージ) NL !B! ブロック を得る。"
+    "DESCRIPTION": "!D! ダメージを与える。 NL このカードで敵を倒すと、最大HPが !M! 増加し、 !ruina:SecondMagic! ゴールドを得る。 NL 廃棄。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。 NL このカードで敵を倒すと、最大HPが !M! 増加し、 !ruina:SecondMagic! ゴールドを得る。 NL 廃棄。"
   },
   "ruina:HomingInstinct": {
     "NAME": "帰巣本能",
