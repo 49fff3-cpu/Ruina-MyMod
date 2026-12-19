@@ -52,8 +52,8 @@
   },
   "${ModID}:Harvest": {
     "NAME": "Harvest",
-    "DESCRIPTION": "Deal !D! damage. NL This card deals less damage as your HP percent drops (deals max damage at full HP).",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL This card deals less damage as your HP percent drops (deals max damage at full HP). NL Gain !B! Block."
+    "DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold. NL Exhaust."
   },
   "${ModID}:HomingInstinct": {
     "NAME": "Homing Instinct",
