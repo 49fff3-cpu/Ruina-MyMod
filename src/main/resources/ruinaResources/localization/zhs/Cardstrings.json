@@ -52,8 +52,8 @@
   },
   "ruina:Harvest": {
     "NAME": "丰收",
-    "DESCRIPTION": "造成 !D! 点伤害。 NL 如果这张牌击杀敌人，获得 !M! 点最大生命和 !ruina:SecondMagic! 金币。 NL 消耗。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 如果这张牌击杀敌人，获得 !M! 点最大生命和 !ruina:SecondMagic! 金币。 NL 消耗。"
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 如果这张牌击杀敌人，获得 !M! 点最大生命和 !ruina:SecondMagic! 金币。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。 NL 如果这张牌击杀敌人，获得 !M! 点最大生命和 !ruina:SecondMagic! 金币。"
   },
   "ruina:HomingInstinct": {
     "NAME": "归巢本能",

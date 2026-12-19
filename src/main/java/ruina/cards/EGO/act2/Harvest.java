@@ -1,6 +1,8 @@
 package ruina.cards.EGO.act2;
 
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
+import com.megacrit.cardcrawl.actions.common.DamageAction;
+import com.megacrit.cardcrawl.cards.DamageInfo;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
@@ -31,17 +33,16 @@ public class Harvest extends AbstractEgoCard {
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
-        dmg(m, AbstractGameAction.AttackEffect.SLASH_HEAVY);
-        atb(new AbstractGameAction() {
+        atb(new DamageAction(m, new DamageInfo(p, damage, damageTypeForTurn), AbstractGameAction.AttackEffect.SLASH_HEAVY) {
             @Override
             public void update() {
-                if ((m.isDying || m.isDead || m.currentHealth <= 0) && !m.halfDead) {
+                super.update();
+                if (isDone && (m.isDying || m.isDead || m.currentHealth <= 0) && !m.halfDead) {
                     p.increaseMaxHp(magicNumber, true);
                     AbstractDungeon.effectList.add(new RainingGoldEffect(secondMagicNumber));
                     p.gainGold(secondMagicNumber);
                     AbstractDungeon.effectList.add(new GainGoldTextEffect(secondMagicNumber));
                 }
-                isDone = true;
             }
         });
     }
