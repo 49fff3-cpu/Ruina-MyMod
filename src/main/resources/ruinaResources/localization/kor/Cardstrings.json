@@ -889,7 +889,7 @@
   },
   "ruina:Forgotten": {
     "NAME": "잊혀짐",
-    "DESCRIPTION": "방어도를 !B! 얻습니다. NL 피해를 !D! 줍니다. NL 적이 공격할 의도가 있다면 약화와 취약을 !M! 부여합니다."
+    "DESCRIPTION": "방어도를 !B! 얻습니다. NL 피해를 !D! 줍니다. NL 적의 무작위 버프 1개를 제거합니다."
   },
   "ruina:GreenStem": {
     "NAME": "녹색 줄기",

@@ -889,7 +889,7 @@
   },
   "ruina:Forgotten": {
     "NAME": "忘却",
-    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 造成 !D! 点伤害。 NL 如果目标敌人的意图是攻击，则给予其 !M! 层 虚弱 和 易伤  。"
+    "DESCRIPTION": "获得 !B! 点 格挡 。 NL 造成 !D! 点伤害。 NL 移除敌人一个随机增益。"
   },
   "ruina:GreenStem": {
     "NAME": "翠枝",

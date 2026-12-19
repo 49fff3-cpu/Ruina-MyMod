@@ -889,7 +889,7 @@
   },
   "ruina:Forgotten": {
     "NAME": "忘却",
-    "DESCRIPTION": "!B! ブロック を得る。 NL !D! ダメージを与える。 NL 敵が攻撃予定なら、 弱体 と 脱力 !M! を与える。"
+    "DESCRIPTION": "!B! ブロック を得る。 NL !D! ダメージを与える。 NL 敵のランダムなバフを1つ解除する。"
   },
   "ruina:GreenStem": {
     "NAME": "緑の枝",
