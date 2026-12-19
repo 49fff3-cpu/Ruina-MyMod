@@ -52,8 +52,8 @@
   },
   "${ModID}:Harvest": {
     "NAME": "Harvest",
-    "DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold. NL Exhaust."
+    "DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. NL If this kills an enemy, gain !M! Max HP and !ruina:SecondMagic! Gold."
   },
   "${ModID}:HomingInstinct": {
     "NAME": "Homing Instinct",

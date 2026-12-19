@@ -52,8 +52,8 @@
   },
   "ruina:Harvest": {
     "NAME": "Жатва",
-    "DESCRIPTION": "Наносит !D! урона. NL Если эта карта убивает врага, увеличивает макс. ОЗ на !M! и даёт !ruina:SecondMagic! золота. NL Сжигается.",
-    "UPGRADE_DESCRIPTION": "Наносит !D! урона. NL Если эта карта убивает врага, увеличивает макс. ОЗ на !M! и даёт !ruina:SecondMagic! золота. NL Сжигается."
+    "DESCRIPTION": "Наносит !D! урона. NL Если эта карта убивает врага, увеличивает макс. ОЗ на !M! и даёт !ruina:SecondMagic! золота.",
+    "UPGRADE_DESCRIPTION": "Наносит !D! урона. NL Если эта карта убивает врага, увеличивает макс. ОЗ на !M! и даёт !ruina:SecondMagic! золота."
   },
   "ruina:HomingInstinct": {
     "NAME": "Ориентирование",
