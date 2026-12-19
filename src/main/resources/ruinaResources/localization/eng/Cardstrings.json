@@ -889,7 +889,7 @@
   },
   "${ModID}:Forgotten": {
     "NAME": "The Forgotten",
-    "DESCRIPTION": "Gain !B! Block. NL Deal !D! damage. NL If the enemy intends to attack, apply !M! Weak and Vulnerable."
+    "DESCRIPTION": "Gain !B! Block. NL Deal !D! damage. NL Remove a random buff from the enemy."
   },
   "${ModID}:GreenStem": {
     "NAME": "Green Stem",
