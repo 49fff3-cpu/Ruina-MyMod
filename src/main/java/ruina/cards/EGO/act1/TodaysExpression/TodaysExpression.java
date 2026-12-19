@@ -14,8 +14,8 @@ import static ruina.util.Wiz.atb;
 public class TodaysExpression extends AbstractEgoCard {
     public final static String ID = makeID(TodaysExpression.class.getSimpleName());
 
-    private static final int BLOCK = 18;
-    private static final int UP_BLOCK = 5;
+    private static final int BLOCK = 22;
+    private static final int UP_BLOCK = 6;
 
     protected static AbstractMonster target;
 

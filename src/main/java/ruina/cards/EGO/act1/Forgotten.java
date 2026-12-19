@@ -27,6 +27,7 @@ public class Forgotten extends AbstractEgoCard {
         super(ID, 2, CardType.ATTACK, CardTarget.ENEMY);
         baseDamage = DAMAGE;
         baseBlock = BLOCK;
+        exhaust = true;
     }
 
     @Override
