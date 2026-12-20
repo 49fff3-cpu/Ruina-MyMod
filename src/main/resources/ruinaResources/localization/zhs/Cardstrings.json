@@ -791,7 +791,7 @@
   },
   "ruina:FrostSplinter": {
     "NAME": "霜雕",
-    "DESCRIPTION": "在你的回合开始时，获得 [E] ，抽 !M! 张牌，然后 ruina:冰冻 !ruina:SecondMagic! 张牌。"
+    "DESCRIPTION": "在你的回合开始时，获得 [E] ，抽 !M! 张牌并获得 !ruina:SecondMagic! 层 虚弱 。"
   },
   "ruina:Guilt": {
     "NAME": "罪恶感",
@@ -847,7 +847,7 @@
   },
   "ruina:BlackSwan": {
     "NAME": "黑天鹅",
-    "DESCRIPTION": "给予 !M! 层 ruina:腐蚀 。 NL 本回合如果你给予过负面状态，耗能变为0。"
+    "DESCRIPTION": "给予 !M! 层 ruina:腐蚀 和 !ruina:SecondMagic! 层 中毒 。 NL 本回合如果你给予过负面状态，耗能变为0。"
   },
   "ruina:Gift": {
     "NAME": "礼物",

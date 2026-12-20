@@ -13,12 +13,12 @@ public class FrostSplinter extends AbstractEgoCard {
 
     public static final int COST = 0;
     public static final int DRAW = 1;
-    public static final int DISPLAY_FREEZE = 1;
+    public static final int WEAK = 1;
 
     public FrostSplinter() {
         super(ID, COST, CardType.POWER, CardTarget.SELF);
         magicNumber = baseMagicNumber = DRAW;
-        secondMagicNumber = baseSecondMagicNumber = DISPLAY_FREEZE;
+        secondMagicNumber = baseSecondMagicNumber = WEAK;
     }
 
     @Override

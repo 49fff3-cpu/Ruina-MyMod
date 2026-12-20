@@ -3,6 +3,7 @@ package ruina.cards.EGO.act1;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
+import com.megacrit.cardcrawl.powers.PoisonPower;
 import ruina.cards.EGO.AbstractEgoCard;
 import ruina.patches.PlayerSpireFields;
 import ruina.powers.Erosion;
@@ -16,11 +17,14 @@ public class BlackSwan extends AbstractEgoCard {
 
     public static final int EROSION = 4;
     public static final int UP_EROSION = 2;
+    public static final int POISON = 4;
+    public static final int UP_POISON = 2;
     private boolean costReducedByEffect = false;
 
     public BlackSwan() {
         super(ID, 1, CardType.SKILL, CardTarget.ENEMY);
         magicNumber = baseMagicNumber = EROSION;
+        secondMagicNumber = baseSecondMagicNumber = POISON;
     }
 
     @Override
@@ -41,6 +45,7 @@ public class BlackSwan extends AbstractEgoCard {
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
         applyToTarget(m, p, new Erosion(m, magicNumber, false));
+        applyToTarget(m, p, new PoisonPower(m, p, secondMagicNumber));
     }
 
     @Override
@@ -54,5 +59,6 @@ public class BlackSwan extends AbstractEgoCard {
     @Override
     public void upp() {
         upgradeMagicNumber(UP_EROSION);
+        upgradeSecondMagic(UP_POISON);
     }
 }
