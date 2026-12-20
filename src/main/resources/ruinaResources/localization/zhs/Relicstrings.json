@@ -125,7 +125,7 @@
     "NAME": "Book of E.G.O.",
     "FLAVOR": "There is a light within all of us. A light that will one day break free and change the world.",
     "DESCRIPTIONS": [
-      "获得时，从3张 #yEGO 卡牌中选择1张加入你的牌组。"
+      "获得时，从3张 #yEGO 卡牌中选择1张加入你的牌组。在你的回合结束时， #y消耗 手牌中的1张随机 #p诅咒 。"
     ]
   }
 }
