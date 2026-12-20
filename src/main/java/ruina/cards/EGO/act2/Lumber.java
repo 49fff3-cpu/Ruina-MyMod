@@ -7,6 +7,8 @@ import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import ruina.actions.CallbackExhaustAction;
+import ruina.cardmods.BlockUpMod;
+import basemod.helpers.CardModifierManager;
 import ruina.cards.EGO.AbstractEgoCard;
 import ruina.vfx.BloodSplatter;
 
@@ -15,16 +17,19 @@ import java.util.function.Consumer;
 
 import static ruina.RuinaMod.makeID;
 import static ruina.util.Wiz.atb;
+import static ruina.util.Wiz.block;
 
 public class Lumber extends AbstractEgoCard {
     public final static String ID = makeID(Lumber.class.getSimpleName());
 
-    public static final int DAMAGE = 10;
+    public static final int DAMAGE = 7;
+    public static final int BLOCK = 7;
     public static final int EXHAUST = 2;
 
     public Lumber() {
         super(ID, 1, CardType.ATTACK, CardTarget.ENEMY);
         baseDamage = DAMAGE;
+        baseBlock = BLOCK;
         magicNumber = baseMagicNumber = EXHAUST;
         shuffleBackIntoDrawPile = true;
     }
@@ -39,6 +44,7 @@ public class Lumber extends AbstractEgoCard {
             }
         });
         dmg(m, AbstractGameAction.AttackEffect.SLASH_HEAVY);
+        block(p, block);
 
         AbstractCard thisCard = this;
         Consumer<ArrayList<AbstractCard>> consumer = abstractCards -> {
@@ -46,6 +52,10 @@ public class Lumber extends AbstractEgoCard {
                 if (card.type == CardType.ATTACK) {
                     if (card.baseDamage > 0) {
                         atb(new ModifyDamageAction(thisCard.uuid, card.baseDamage));
+                    }
+                } else if (card.type == CardType.SKILL) {
+                    if (card.baseBlock > 0) {
+                        CardModifierManager.addModifier(thisCard, new BlockUpMod(card.baseBlock));
                     }
                 }
             }
