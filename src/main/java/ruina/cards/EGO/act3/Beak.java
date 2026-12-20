@@ -1,7 +1,5 @@
 package ruina.cards.EGO.act3;
 
-import basemod.helpers.CardModifierManager;
-import com.badlogic.gdx.graphics.Color;
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
 import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
@@ -9,9 +7,12 @@ import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.localization.PowerStrings;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.powers.AbstractPower;
-import ruina.cardmods.ExhaustMod;
 import ruina.cards.EGO.AbstractEgoCard;
 import ruina.powers.AbstractLambdaPower;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 
 import static ruina.RuinaMod.makeID;
 import static ruina.util.Wiz.*;
@@ -25,7 +26,7 @@ public class Beak extends AbstractEgoCard {
     public static final String[] POWER_DESCRIPTIONS = powerStrings.DESCRIPTIONS;
 
     public Beak() {
-        super(ID, 1, CardType.POWER, CardTarget.SELF);
+        super(ID, 2, CardType.POWER, CardTarget.SELF);
     }
 
     @Override
@@ -37,22 +38,21 @@ public class Beak extends AbstractEgoCard {
                     atb(new AbstractGameAction() {
                         @Override
                         public void update() {
-                            if (!adp().hand.isEmpty()) {
-                                AbstractCard mostExpensiveCard = adp().hand.group.get(0);
-                                int highestCost = mostExpensiveCard.costForTurn;
-                                for (AbstractCard card : adp().hand.group) {
-                                    if (card.costForTurn > highestCost) {
-                                        mostExpensiveCard = card;
-                                        highestCost = card.costForTurn;
-                                    }
+                            ArrayList<AbstractCard> expensiveCards = new ArrayList<>();
+                            for (AbstractCard card : adp().hand.group) {
+                                if (card.costForTurn >= 0) {
+                                    expensiveCards.add(card);
                                 }
-                                flash();
-                                mostExpensiveCard.cost = 0;
-                                mostExpensiveCard.costForTurn = 0;
-                                mostExpensiveCard.isCostModified = true;
-                                mostExpensiveCard.superFlash(Color.GOLD.cpy());
-                                CardModifierManager.addModifier(mostExpensiveCard, new ExhaustMod());
                             }
+                            Collections.sort(expensiveCards, Comparator.comparingInt((AbstractCard card) -> card.costForTurn).reversed());
+                            for (int j = 0; j < Math.min(2, expensiveCards.size()); j++) {
+                                AbstractCard card = expensiveCards.get(j);
+                                int reducedCost = Math.max(0, card.costForTurn - 1);
+                                card.setCostForTurn(reducedCost);
+                                card.isCostModified = card.costForTurn != card.cost;
+                                card.superFlash();
+                            }
+                            flash();
                             this.isDone = true;
                         }
                     });

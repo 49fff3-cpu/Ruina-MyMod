@@ -48,7 +48,7 @@
   },
   "${ModID}:Lumber": {
     "NAME": "Lumber",
-    "DESCRIPTION": "Deal !D! damage. NL Exhaust up to !M! cards. For each Attack Exhausted, add its base damage to this card's damage. NL Shuffle this card into your draw pile."
+    "DESCRIPTION": "Deal !D! damage. NL Gain !B! Block. NL Exhaust up to !M! cards. Increase this card's base damage by the base damage of Exhausted Attacks. Increase this card's base Block by the base Block of Exhausted Skills. NL Shuffle this card into your draw pile."
   },
   "${ModID}:Harvest": {
     "NAME": "Harvest",
@@ -102,7 +102,7 @@
   },
   "${ModID}:Beak": {
     "NAME": "Beak",
-    "DESCRIPTION": "At the start of your turn, reduce the cost of the highest cost card in your hand to 0 this combat and give it Exhaust."
+    "DESCRIPTION": "At the start of your turn, reduce the cost of the 2 highest-cost cards in your hand by 1."
   },
   "${ModID}:Lamp": {
     "NAME": "Lamp",

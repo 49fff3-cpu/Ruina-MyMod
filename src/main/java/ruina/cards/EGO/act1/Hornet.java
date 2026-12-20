@@ -13,7 +13,7 @@ import static ruina.util.Wiz.applyToTarget;
 public class Hornet extends AbstractEgoCard {
     public final static String ID = makeID(Hornet.class.getSimpleName());
     public static final int DAMAGE = 15;
-    private static final int UP_DAMAGE = 7;
+    private static final int UP_COST = 1;
 
     public Hornet() {
         super(ID, 3, CardType.ATTACK, CardTarget.ENEMY);
@@ -28,5 +28,5 @@ public class Hornet extends AbstractEgoCard {
     }
 
     @Override
-    public void upp() { upgradeDamage(UP_DAMAGE); }
+    public void upp() { upgradeBaseCost(UP_COST); }
 }
