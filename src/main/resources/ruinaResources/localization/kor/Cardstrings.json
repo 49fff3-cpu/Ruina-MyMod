@@ -791,7 +791,7 @@
   },
   "ruina:FrostSplinter": {
     "NAME": "서리조각",
-    "DESCRIPTION": "매 턴 시작시, [E] 를 추가로 얻고 , 카드를 !M! 장 뽑고, 카드 !ruina:SecondMagic! 장을 ruina:동결 시킵니다."
+    "DESCRIPTION": "매 턴 시작시, [E] 를 얻고 카드를 !M! 장 뽑으며, 약화를 !ruina:SecondMagic! 얻습니다."
   },
   "ruina:Guilt": {
     "NAME": "죄악감",
@@ -847,7 +847,7 @@
   },
   "ruina:BlackSwan": {
     "NAME": "흑조",
-    "DESCRIPTION": "ruina:부식 을 !M! 부여합니다. NL 이번 턴에 적에게 해로운 효과를 부여했다면, 이 카드의 비용이 0이 됩니다."
+    "DESCRIPTION": "ruina:부식 !M! 과 독 !ruina:SecondMagic! 을 부여합니다. NL 이번 턴에 적에게 해로운 효과를 부여했다면, 이 카드의 비용이 0이 됩니다."
   },
   "ruina:Gift": {
     "NAME": "선물",

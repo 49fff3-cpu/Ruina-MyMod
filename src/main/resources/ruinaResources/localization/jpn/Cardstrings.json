@@ -791,7 +791,7 @@
   },
   "ruina:FrostSplinter": {
     "NAME": "霜の欠片",
-    "DESCRIPTION": "ターン開始時、 [E] を得て、カードを !M! 枚引き、 NL !ruina:SecondMagic! 枚のカードを ruina:凍結 。"
+    "DESCRIPTION": "ターン開始時、 [E] を得て、カードを !M! 枚引き、 脱力 !ruina:SecondMagic! を得る。"
   },
   "ruina:Guilt": {
     "NAME": "罪悪感",
@@ -847,7 +847,7 @@
   },
   "ruina:BlackSwan": {
     "NAME": "黒鳥",
-    "DESCRIPTION": " ruina:腐食 !M! を与える。 NL このターンデバフを与えたなら、このカードのコストは0。"
+    "DESCRIPTION": " ruina:腐食 !M! と 毒 !ruina:SecondMagic! を与える。 NL このターンデバフを与えたなら、このカードのコストは0。"
   },
   "ruina:Gift": {
     "NAME": "プレゼント",

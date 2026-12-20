@@ -791,7 +791,7 @@
   },
   "ruina:FrostSplinter": {
     "NAME": "Ледяной осколок",
-    "DESCRIPTION": "Вы получаете [E] , берёте !M! доп. карту и ruina:Замораживаете !ruina:SecondMagic! карту в начале каждого вашего хода."
+    "DESCRIPTION": "В начале хода получает [E] , берёт !M! карту и получает !ruina:SecondMagic! Слабости."
   },
   "ruina:Guilt": {
     "NAME": "Вина",
@@ -847,7 +847,7 @@
   },
   "ruina:BlackSwan": {
     "NAME": "Чёрный лебедь",
-    "DESCRIPTION": "Накладывает !M! ruina:Эрозии. NL Стоит 0, если вы накладывали отриц. эффекты в этом ходу."
+    "DESCRIPTION": "Накладывает !M! ruina:Эрозии и !ruina:SecondMagic! Яда. NL Стоит 0, если вы накладывали отриц. эффекты в этом ходу."
   },
   "ruina:Gift": {
     "NAME": "Подарочек",

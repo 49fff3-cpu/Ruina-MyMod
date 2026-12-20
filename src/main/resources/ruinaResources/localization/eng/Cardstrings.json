@@ -791,7 +791,7 @@
   },
   "${ModID}:FrostSplinter": {
     "NAME": "Frost Splinter",
-    "DESCRIPTION": "At the start of your turn, gain [E] , draw !M! card, and ruina:Freeze !ruina:SecondMagic! card."
+    "DESCRIPTION": "At the start of your turn, gain [E] , draw !M! card, and gain !ruina:SecondMagic! Weak."
   },
   "${ModID}:Guilt": {
     "NAME": "Guilt",
@@ -847,7 +847,7 @@
   },
   "${ModID}:BlackSwan": {
     "NAME": "Black Swan",
-    "DESCRIPTION": "Apply !M! ruina:Erosion. NL If you applied a debuff this turn, this card costs 0."
+    "DESCRIPTION": "Apply !M! ruina:Erosion and !ruina:SecondMagic! Poison. NL If you applied a debuff this turn, this card costs 0."
   },
   "${ModID}:Gift": {
     "NAME": "Gift",
