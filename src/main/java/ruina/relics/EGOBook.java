@@ -1,10 +1,11 @@
 package ruina.relics;
 
-import ruina.actions.ChooseEgoCardRewardAction;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.screens.CardRewardScreen;
+import ruina.actions.ExhaustRandomCurseInHandAction;
 import ruina.cards.EGO.AbstractEgoCard;
 
 import static ruina.RuinaMod.makeID;
-import static ruina.util.Wiz.atb;
 
 public class EGOBook extends AbstractEasyRelic {
     public static final String ID = makeID(EGOBook.class.getSimpleName());
@@ -16,7 +17,12 @@ public class EGOBook extends AbstractEasyRelic {
     @Override
     public void onEquip() {
         this.flash();
-        atb(new ChooseEgoCardRewardAction(AbstractEgoCard.getRandomEgoCards(3)));
+        AbstractDungeon.cardRewardScreen.open(AbstractEgoCard.getRandomEgoCards(3), null, CardRewardScreen.TEXT[1]);
+    }
+
+    @Override
+    public void onPlayerEndTurn() {
+        AbstractDungeon.actionManager.addToBottom(new ExhaustRandomCurseInHandAction(this));
     }
 
     @Override
