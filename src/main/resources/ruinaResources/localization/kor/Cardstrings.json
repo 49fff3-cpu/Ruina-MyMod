@@ -39,7 +39,7 @@
   },
   "ruina:BlindRage": {
     "NAME": "눈 먼 분노",
-    "DESCRIPTION": "적 전체에 피해를 !D! 줍니다. NL 피해를 !M! 받습니다. NL 체력이 50% 또는 그 이하일경우, 이 카드의 비용이 0이 됩니다."
+    "DESCRIPTION": "모든 적에게 피해를 !D! 줍니다. NL 모든 적에게 ruina:부식 을 !M! 부여합니다. NL 체력이 50% 이하라면 비용이 0이 됩니다."
   },
   "ruina:SwordSharpened": {
     "NAME": "눈물로 벼려낸 검",
@@ -918,7 +918,7 @@
   },
   "ruina:Regret": {
     "NAME": "후회",
-    "DESCRIPTION": "피해를 !D! 줍니다. NL 손 안에 있는 상태이상이나 저주 카드 1장당 !D! 피해를 한 번 더 입힙니다."
+    "DESCRIPTION": "피해를 !D! 줍니다. NL 손에 있는 상태이상과 저주를 모두 소멸시킵니다. NL 소멸시킨 카드 수만큼 힘, 민첩, 에너지를 얻고 같은 수만큼 카드를 뽑습니다."
   },
   "ruina:GrindingGears": {
     "NAME": "갈려나가는 톱니",

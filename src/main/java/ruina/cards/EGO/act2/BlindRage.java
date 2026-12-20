@@ -2,19 +2,19 @@ package ruina.cards.EGO.act2;
 
 import com.badlogic.gdx.graphics.Color;
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
-import com.megacrit.cardcrawl.actions.common.DamageAction;
 import com.megacrit.cardcrawl.cards.AbstractCard;
-import com.megacrit.cardcrawl.cards.DamageInfo;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.vfx.BorderFlashEffect;
 import ruina.cards.EGO.AbstractEgoCard;
 import ruina.monsters.AbstractRuinaMonster;
+import ruina.powers.Erosion;
 import ruina.vfx.ErosionSplatter;
 
 import static ruina.RuinaMod.makeID;
 import static ruina.util.Wiz.adp;
+import static ruina.util.Wiz.applyToTarget;
 import static ruina.util.Wiz.atb;
 
 public class BlindRage extends AbstractEgoCard {
@@ -22,15 +22,15 @@ public class BlindRage extends AbstractEgoCard {
 
     public static final int DAMAGE = 26;
     public static final int UP_DAMAGE = 4;
-    public static final int SELF_DAMAGE = 6;
-    public static final int UP_SELF_DAMAGE = -2;
+    public static final int EROSION = 4;
+    public static final int UP_EROSION = 2;
 
     private boolean fromHPThreshold = false;
 
     public BlindRage() {
         super(ID, 2, CardType.ATTACK, CardTarget.ALL_ENEMY);
         baseDamage = DAMAGE;
-        magicNumber = baseMagicNumber = SELF_DAMAGE;
+        magicNumber = baseMagicNumber = EROSION;
         isMultiDamage = true;
     }
 
@@ -46,7 +46,11 @@ public class BlindRage extends AbstractEgoCard {
             }
         });
         allDmg(AbstractGameAction.AttackEffect.NONE);
-        atb(new DamageAction(p, new DamageInfo(p, this.magicNumber, DamageInfo.DamageType.THORNS), AbstractGameAction.AttackEffect.POISON));
+        for (AbstractMonster monster : AbstractDungeon.getCurrRoom().monsters.monsters) {
+            if (!monster.isDeadOrEscaped()) {
+                applyToTarget(monster, p, new Erosion(monster, magicNumber));
+            }
+        }
     }
 
     @Override
@@ -80,6 +84,6 @@ public class BlindRage extends AbstractEgoCard {
     @Override
     public void upp() {
         upgradeDamage(UP_DAMAGE);
-        upgradeMagicNumber(UP_SELF_DAMAGE);
+        upgradeMagicNumber(UP_EROSION);
     }
 }
