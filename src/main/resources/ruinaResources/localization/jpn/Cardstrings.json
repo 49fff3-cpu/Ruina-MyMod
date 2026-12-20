@@ -39,7 +39,7 @@
   },
   "ruina:BlindRage": {
     "NAME": "目の眩む憤怒",
-    "DESCRIPTION": "全ての敵に !D! ダメージを与える。 NL あなたも !M! ダメージを受ける。 NL あなたのHPが50%以下ならこのカードのコストは0。"
+    "DESCRIPTION": "全ての敵に !D! ダメージを与える。 NL 全ての敵に ruina:腐食 !M! を与える。 NL あなたのHPが50%以下ならこのカードのコストは0。"
   },
   "ruina:SwordSharpened": {
     "NAME": "涙で研ぎ澄まされた剣",
@@ -918,7 +918,7 @@
   },
   "ruina:Regret": {
     "NAME": "後悔",
-    "DESCRIPTION": "!D! ダメージを与える。 NL 手札に呪いか状態異常があるとき、その枚数分追加で !D! ダメージを与える。"
+    "DESCRIPTION": "!D! ダメージを与える。 NL 手札の呪いと状態異常を全て廃棄する。 NL 廃棄した枚数分の 筋力 、 敏捷性 、 エナジー を得て、同じ枚数のカードを引く。"
   },
   "ruina:GrindingGears": {
     "NAME": "研削",

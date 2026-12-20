@@ -39,7 +39,7 @@
   },
   "${ModID}:BlindRage": {
     "NAME": "Blind Rage",
-    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Take !M! damage. NL If your HP is at or below 50%, this card costs 0."
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Apply !M! ruina:Erosion to ALL enemies. NL If your HP is at or below 50%, this card costs 0."
   },
   "${ModID}:SwordSharpened": {
     "NAME": "Sword Sharpened With Tears",
@@ -918,7 +918,7 @@
   },
   "${ModID}:Regret": {
     "NAME": "Regret",
-    "DESCRIPTION": "Deal !D! damage. NL Deal !D! damage again for each Status and Curse in your hand."
+    "DESCRIPTION": "Deal !D! damage. NL Exhaust all Status and Curses in your hand. NL Gain Strength, Dexterity, and Energy equal to the number exhausted, then draw that many cards."
   },
   "${ModID}:GrindingGears": {
     "NAME": "Grinding Gears",

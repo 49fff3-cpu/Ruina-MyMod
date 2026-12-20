@@ -39,7 +39,7 @@
   },
   "ruina:BlindRage": {
     "NAME": "盲眼怒火",
-    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 受到 !M! 点伤害。 NL 如果你的生命不超过50%，这张牌的耗能变为0。"
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 对所有敌人施加 !M! 层 ruina:腐蚀 。 NL 如果你的生命不超过50%，这张牌的耗能变为0。"
   },
   "ruina:SwordSharpened": {
     "NAME": "泪锋之剑",
@@ -918,7 +918,7 @@
   },
   "ruina:Regret": {
     "NAME": "悔恨",
-    "DESCRIPTION": "造成 !D! 点伤害。 NL 手牌中每有一张 状态牌 或 诅咒 牌就造成一次 !D! 点伤害。"
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 消耗手牌中的所有 状态牌 和 诅咒 。 NL 根据消耗的牌数获得 力量 、 敏捷 和能量，然后抽取等量的牌。"
   },
   "ruina:GrindingGears": {
     "NAME": "发抖",
