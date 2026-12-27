@@ -21,8 +21,8 @@ public class DeadSilence extends AbstractEgoCard {
     public final static String ID = makeID(DeadSilence.class.getSimpleName());
 
     public static final int DAMAGE = 20;
-    public static final int COST = 4;
-    public static final int UP_COST = 3;
+    public static final int UP_DAMAGE = 10;
+    public static final int COST = 3;
     public static final int ENERGY = 2;
 
     public DeadSilence() {
@@ -59,6 +59,6 @@ public class DeadSilence extends AbstractEgoCard {
 
     @Override
     public void upp() {
-        upgradeBaseCost(UP_COST);
+        upgradeDamage(UP_DAMAGE);
     }
 }
