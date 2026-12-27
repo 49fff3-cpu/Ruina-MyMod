@@ -1,6 +1,7 @@
 package ruina.cards.EGO.act1;
 
 import basemod.helpers.CardModifierManager;
+import com.evacipated.cardcrawl.mod.stslib.variables.ExhaustiveVariable;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.powers.ArtifactPower;
@@ -19,12 +20,13 @@ public class OurGalaxy extends AbstractEgoCard implements ManifestCallbackInterf
     private static final int REGEN = 3;
     private static final int UP_BLOCK = 2;
     private static final int UP_REGEN = 1;
+    private static final int EXHAUSTIVE = 2;
 
     public OurGalaxy() {
         super(ID, 2, CardType.SKILL, CardTarget.SELF);
         baseBlock = BLOCK;
         magicNumber = baseMagicNumber = REGEN;
-        exhaust = true;
+        ExhaustiveVariable.setBaseValue(this, EXHAUSTIVE);
         CardModifierManager.addModifier(this, new ManifestMod());
     }
 

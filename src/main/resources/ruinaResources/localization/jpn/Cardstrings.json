@@ -869,7 +869,7 @@
   },
   "ruina:OurGalaxy": {
     "NAME": "僕らの銀河",
-    "DESCRIPTION": " !B! ブロック 得る。 NL 再生 !M! を得る。 NL ruina:発現 によって [E] を支払う度、 アーティファクト を得る。"
+    "DESCRIPTION": " !B! ブロック 得る。 NL 再生 !M! を得る。 NL ruina:発現 によって [E] を支払う度、 アーティファクト を得る。 NL ruina:使い捨て !stslib:ex!"
   },
   "ruina:Pleasure": {
     "NAME": "快楽",

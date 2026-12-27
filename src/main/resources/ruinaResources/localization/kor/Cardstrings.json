@@ -869,7 +869,7 @@
   },
   "ruina:OurGalaxy": {
     "NAME": "우리의 은하수",
-    "DESCRIPTION": "방어도를 !B! 얻습니다. NL 재생을 !M! 얻습니다. NL ruina:발현 으로 소모된 [E] 만큼 인공물을 획득합니다."
+    "DESCRIPTION": "방어도를 !B! 얻습니다. NL 재생을 !M! 얻습니다. NL ruina:발현 으로 소모된 [E] 만큼 인공물을 획득합니다. NL 남은 사용횟수 !stslib:ex!."
   },
   "ruina:Pleasure": {
     "NAME": "쾌락",
