@@ -23,6 +23,7 @@ public class Twilight extends AbstractEgoCard implements ManifestCallbackInterfa
         super(ID, 3, CardType.ATTACK, CardTarget.ALL_ENEMY);
         baseDamage = DAMAGE;
         isMultiDamage = true;
+        exhaust = true;
         CardModifierManager.addModifier(this, new ManifestMod());
     }
 

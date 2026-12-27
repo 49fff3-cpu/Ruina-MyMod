@@ -869,7 +869,7 @@
   },
   "ruina:OurGalaxy": {
     "NAME": "我们的小小银河",
-    "DESCRIPTION": "获得 !B! 点 格挡 。NL 获得 !M! 层 再生 。 NL 每通过 ruina:展现 支付 [E] 就给予 获得 层 人工制品 。"
+    "DESCRIPTION": "获得 !B! 点 格挡 。NL 获得 !M! 层 再生 。 NL 每通过 ruina:展现 支付 [E] 就给予 获得 层 人工制品 。 NL 消耗性 !stslib:ex! 。"
   },
   "ruina:Pleasure": {
     "NAME": "欢愉",
