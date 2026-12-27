@@ -48,7 +48,7 @@
   },
   "${ModID}:Lumber": {
     "NAME": "Lumber",
-    "DESCRIPTION": "Deal !D! damage. NL Gain !B! Block. NL Exhaust up to !M! cards. Increase this card's base damage by the base damage of Exhausted Attacks. Increase this card's base Block by the base Block of Exhausted Skills. NL Shuffle this card into your draw pile."
+    "DESCRIPTION": "Deal !D! damage. NL Gain !B! Block. NL Once per combat, exhaust up to !M! cards and increase this card's base damage and base Block by the base values of the Exhausted cards. NL Shuffle this card into your draw pile."
   },
   "${ModID}:Harvest": {
     "NAME": "Harvest",
@@ -94,7 +94,7 @@
   },
   "${ModID}:Twilight": {
     "NAME": "Twilight",
-    "DESCRIPTION": "Deal !D! damage and apply Weak equal to the [E] paid for by ruina:Manifest to ALL enemies."
+    "DESCRIPTION": "Deal !D! damage and apply Weak and reduce Strength by the [E] paid for by ruina:Manifest to ALL enemies."
   },
   "${ModID}:Apocalypse": {
     "NAME": "Apocalypse",

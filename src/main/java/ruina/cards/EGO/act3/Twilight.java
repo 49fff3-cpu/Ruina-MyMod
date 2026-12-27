@@ -4,6 +4,7 @@ import basemod.helpers.CardModifierManager;
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
+import com.megacrit.cardcrawl.powers.StrengthPower;
 import com.megacrit.cardcrawl.powers.WeakPower;
 import ruina.cardmods.ManifestMod;
 import ruina.cards.EGO.AbstractEgoCard;
@@ -39,6 +40,7 @@ public class Twilight extends AbstractEgoCard implements ManifestCallbackInterfa
     public void numCardsUsedToManifest(int num) {
         for (AbstractMonster mo : monsterList()) {
             applyToTarget(mo, adp(), new WeakPower(mo, num, false));
+            applyToTarget(mo, adp(), new StrengthPower(mo, -num));
         }
     }
 }
