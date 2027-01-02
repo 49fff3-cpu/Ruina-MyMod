@@ -32,7 +32,7 @@ public class SanguineDesireAction extends AbstractGameAction {
                 this.target.damage(this.info);
 
                 if (this.target.lastDamageTaken > 0) {
-                    applyToTarget(target, source, new Bleed(target, target.lastDamageTaken / 2));
+                    applyToTarget(target, source, new Bleed(target, target.lastDamageTaken / 2, true));
                 }
                 if (AbstractDungeon.getCurrRoom().monsters.areMonstersBasicallyDead()) {
                     AbstractDungeon.actionManager.clearPostCombatActions();

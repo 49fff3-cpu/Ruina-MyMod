@@ -21,12 +21,12 @@ import static ruina.util.Wiz.atb;
 public class Regret extends AbstractEgoCard {
     public final static String ID = makeID(Regret.class.getSimpleName());
     public static final int DAMAGE = 13;
-    public static final int UP_DAMAGE = 3;
+    public static final int UP_DAMAGE = 7;
 
     public Regret() {
         super(ID, 2, CardType.ATTACK, CardTarget.ENEMY);
         damage = baseDamage = DAMAGE;
-        selfRetain = true;
+        exhaust = true;
     }
 
     @Override

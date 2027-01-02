@@ -110,8 +110,7 @@
   },
   "ruina:Justitia": {
     "NAME": "유스티티아",
-    "DESCRIPTION": "대상 적의 체력이 30% 이하일시, 처치합니다. NL 적의 체력을 !M! 감소시킵니다.",
-    "EXTENDED_DESCRIPTION": ["대상 적의 체력이 ", " 또는 그 이하일시, 처치합니다. NL 적의 체력을 !M! 감소시킵니다."]
+    "DESCRIPTION": "체력이 30% 이하인 적을 처치합니다. NL 그 외의 모든 적은 체력을 !M! 잃습니다."
   },
   "ruina:Dazzled": {
     "NAME": "현혹됨",
@@ -834,7 +833,7 @@
   },
   "ruina:SanguineDesire": {
     "NAME": "핏빛 욕망",
-    "DESCRIPTION": "피해를 !D! 줍니다. NL 막히지 않은 피해의 50%만큼 ruina:출혈 을 부여합니다."
+    "DESCRIPTION": "모든 적에게 피해를 !D! 줍니다. NL 막히지 않은 피해의 50%만큼 ruina:출혈 을 부여하며, 1턴 더 지속됩니다."
   },
   "ruina:RedEyes": {
     "NAME": "적안",
@@ -865,7 +864,7 @@
   },
   "ruina:Fragments": {
     "NAME": "어딘가의 조각",
-    "DESCRIPTION": "적의 방어도를 훔쳐 자신의 것으로 만듭니다. NL 피해를 !D! 줍니다. NL 약화를 !M! 부여합니다."
+    "DESCRIPTION": "모든 적의 방어도를 훔쳐 합산한 만큼 얻습니다. NL 모든 적에게 피해를 !D! 줍니다."
   },
   "ruina:OurGalaxy": {
     "NAME": "우리의 은하수",

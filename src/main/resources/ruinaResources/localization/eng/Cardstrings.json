@@ -110,8 +110,7 @@
   },
   "${ModID}:Justitia": {
     "NAME": "Justitia",
-    "DESCRIPTION": "If the enemy's HP is at or below 30%, kill it. NL Enemy loses !M! HP.",
-    "EXTENDED_DESCRIPTION": ["If the enemy's HP is at or below ", ", kill it. NL Enemy loses !M! HP."]
+    "DESCRIPTION": "Kill enemies at or below 30% HP. NL All other enemies lose !M! HP."
   },
   "${ModID}:Dazzled": {
     "NAME": "Dazzled",
@@ -834,7 +833,7 @@
   },
   "${ModID}:SanguineDesire": {
     "NAME": "Sanguine Desire",
-    "DESCRIPTION": "Deal !D! damage. NL Apply ruina:Bleed equal to half the unblocked damage."
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. NL Apply ruina:Bleed equal to half the unblocked damage; it lasts 1 additional turn."
   },
   "${ModID}:RedEyes": {
     "NAME": "Red Eyes",
@@ -865,7 +864,7 @@
   },
   "${ModID}:Fragments": {
     "NAME": "Fragments from Somewhere",
-    "DESCRIPTION": "Steal the enemy's Block. NL Deal !D! damage. NL Apply !M! Weak."
+    "DESCRIPTION": "Steal the Block from ALL enemies and gain the total. NL Deal !D! damage to ALL enemies."
   },
   "${ModID}:OurGalaxy": {
     "NAME": "Our Galaxy",
