@@ -13,8 +13,8 @@ import ruina.monsters.AbstractRuinaMonster;
 import ruina.monsters.act3.JudgementBird;
 
 import static ruina.RuinaMod.makeID;
-import static ruina.util.Wiz.adp;
 import static ruina.util.Wiz.atb;
+import static ruina.util.Wiz.monsterList;
 
 public class Justitia extends AbstractEgoCard {
     public final static String ID = makeID(Justitia.class.getSimpleName());
@@ -23,57 +23,39 @@ public class Justitia extends AbstractEgoCard {
     public static final int HP_LOSS = 11;
 
     public Justitia() {
-        super(ID, 1, CardType.SKILL, CardTarget.ENEMY);
+        super(ID, 1, CardType.SKILL, CardTarget.ALL_ENEMY);
         magicNumber = baseMagicNumber = HP_LOSS;
         isEthereal = true;
     }
 
     @Override
     public void use(AbstractPlayer p, AbstractMonster m) {
-        atb(new AbstractGameAction() {
-            @Override
-            public void update() {
-                float hpThreshold = (float)KILL_THRESHOLD / 100;
-                if (m.currentHealth <= m.maxHealth * hpThreshold) {
-                    AbstractRuinaMonster.playSound("JudgementDing");
-                    JudgementBird.judgementVfx();
-                    atb(new AbstractGameAction() {
-                        @Override
-                        public void update() {
-                            m.currentHealth = 0;
-                            m.healthBarUpdatedEvent();
-                            m.useStaggerAnimation();
-                            AbstractDungeon.effectList.add(new StrikeEffect(m, m.hb.cX, m.hb.cY, 999));
-                            m.damage(new DamageInfo(null, 0, DamageInfo.DamageType.HP_LOSS));
-                            this.isDone = true;
-                        }
-                    });
-                } else {
-                    atb(new DamageAction(m, new DamageInfo(p, magicNumber, DamageInfo.DamageType.HP_LOSS), AbstractGameAction.AttackEffect.POISON));
+        for (AbstractMonster monster : monsterList()) {
+            atb(new AbstractGameAction() {
+                @Override
+                public void update() {
+                    float hpThreshold = (float)KILL_THRESHOLD / 100;
+                    if (monster.currentHealth <= monster.maxHealth * hpThreshold) {
+                        AbstractRuinaMonster.playSound("JudgementDing");
+                        JudgementBird.judgementVfx();
+                        atb(new AbstractGameAction() {
+                            @Override
+                            public void update() {
+                                monster.currentHealth = 0;
+                                monster.healthBarUpdatedEvent();
+                                monster.useStaggerAnimation();
+                                AbstractDungeon.effectList.add(new StrikeEffect(monster, monster.hb.cX, monster.hb.cY, 999));
+                                monster.damage(new DamageInfo(null, 0, DamageInfo.DamageType.HP_LOSS));
+                                this.isDone = true;
+                            }
+                        });
+                    } else {
+                        atb(new DamageAction(monster, new DamageInfo(p, magicNumber, DamageInfo.DamageType.HP_LOSS), AbstractGameAction.AttackEffect.POISON));
+                    }
+                    this.isDone = true;
                 }
-                this.isDone = true;
-            }
-        });
-    }
-
-    @Override
-    public void calculateCardDamage(AbstractMonster mo) {
-        super.calculateCardDamage(mo);
-        //changes description when player is hovering monster to show kill threshold
-        if (mo != null) {
-            float hpThreshold = (float)KILL_THRESHOLD / 100;
-            int monsterThreshold = (int)(mo.maxHealth * hpThreshold);
-            this.rawDescription = cardStrings.EXTENDED_DESCRIPTION[0] + monsterThreshold + cardStrings.EXTENDED_DESCRIPTION[1];
-            this.initializeDescription();
+            });
         }
-    }
-
-    @Override
-    public void update() {
-        super.update();
-        //changes description back when player is not hovering monster
-        this.rawDescription = cardStrings.DESCRIPTION;
-        this.initializeDescription();
     }
 
     @Override

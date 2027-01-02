@@ -110,8 +110,7 @@
   },
   "ruina:Justitia": {
     "NAME": "正义裁决",
-    "DESCRIPTION": "如果敌人的生命不高于30%，杀死它。 NL 敌人失去 !M! 点生命。",
-    "EXTENDED_DESCRIPTION": ["如果敌人的生命不高于 ", ", 杀死它。 NL 敌人失去 !M! 点生命。"]
+    "DESCRIPTION": "消灭生命值不高于30%的敌人。NL 其他敌人失去 !M! 点生命。"
   },
   "ruina:Dazzled": {
     "NAME": "眩晕",
@@ -834,7 +833,7 @@
   },
   "ruina:SanguineDesire": {
     "NAME": "血欲",
-    "DESCRIPTION": "造成 !D! 点伤害。 NL 施加等于未格挡伤害一半的 ruina:流血 。"
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。 NL 施加等于未格挡伤害一半的 ruina:流血 ，持续时间延长1回合。"
   },
   "ruina:RedEyes": {
     "NAME": "赤瞳",
@@ -865,7 +864,7 @@
   },
   "ruina:Fragments": {
     "NAME": "彼方的碎片",
-    "DESCRIPTION": "窃取敌人的 格挡 。 NL 造成 !D! 点伤害。 NL 给予 !M! 层 虚弱 。"
+    "DESCRIPTION": "窃取所有敌人的 格挡 并获得其总和。NL 对所有敌人造成 !D! 点伤害。"
   },
   "ruina:OurGalaxy": {
     "NAME": "我们的小小银河",

@@ -110,8 +110,7 @@
   },
   "ruina:Justitia": {
     "NAME": "ユースティティア",
-    "DESCRIPTION": " 敵のHPが30%以下の時、即死させる。 NL 敵はHPを !M! 失う。",
-    "EXTENDED_DESCRIPTION": [" 敵のHPが ", ", 以下の時、即死させる。 NL 敵はHPを !M! 失う。"]
+    "DESCRIPTION": "HPが30%以下の敵を即死させる。 NL それ以外の敵はHPを !M! 失う。"
   },
   "ruina:Dazzled": {
     "NAME": "眩惑",
@@ -834,7 +833,7 @@
   },
   "ruina:SanguineDesire": {
     "NAME": "血色の欲望",
-    "DESCRIPTION": "!D! ダメージを与える。 NL これで減らしたHPの半分に等しい ruina:出血 を与える。"
+    "DESCRIPTION": "全ての敵に !D! ダメージを与える。 NL ブロックされなかったダメージの半分に等しい ruina:出血 を与える。出血は1ターン長く持続する。"
   },
   "ruina:RedEyes": {
     "NAME": "赤眼",
@@ -865,7 +864,7 @@
   },
   "ruina:Fragments": {
     "NAME": "どこかの欠片",
-    "DESCRIPTION": "敵の ブロック を奪う。 NL !D! ダメージを与える。 NL 脱力 !M! を与える。"
+    "DESCRIPTION": "全ての敵の ブロック を奪い、その合計を得る。 NL 全ての敵に !D! ダメージを与える。"
   },
   "ruina:OurGalaxy": {
     "NAME": "僕らの銀河",
